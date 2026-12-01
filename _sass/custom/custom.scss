@@ -265,9 +265,23 @@ h1,
 }
 
 // Adapted variant: third-party tools wired into MASI Snakemake
-// (`snake: adapted` front matter). Same mark, amber instead of green.
+// (`snake: adapted` front matter). Same mark, amber instead of green, and
+// the whole thumbnail sits on an amber wash so adapted cards read as a
+// separate family from MASI tools at a glance.
 .gallery-card-snake-adapted {
   color: #b8860b;
+}
+
+.gallery-card[data-snake="adapted"] .gallery-card-thumb {
+  background: #efdcb8; // amber wash — distinct from $vu-cream and $vu-gold-wash
+
+  .gallery-card-thumb-placeholder {
+    color: $vu-oak-dark;
+  }
+
+  .gallery-card-snake {
+    border-color: #d9bf8f;
+  }
 }
 
 .gallery-card-thumb-placeholder {
