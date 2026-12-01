@@ -264,6 +264,12 @@ h1,
   }
 }
 
+// Adapted variant: third-party tools wired into MASI Snakemake
+// (`snake: adapted` front matter). Same mark, amber instead of green.
+.gallery-card-snake-adapted {
+  color: #b8860b;
+}
+
 .gallery-card-thumb-placeholder {
   display: flex;
   align-items: center;
@@ -427,6 +433,12 @@ h1,
   }
 }
 
+// Item-page variant of the adapted badge: amber ring, brown-amber text.
+.gallery-item-snake-adapted {
+  color: #8a5a00;
+  border-color: #d99e0b;
+}
+
 .gallery-item-meta {
   display: flex;
   flex-direction: column;
@@ -462,4 +474,44 @@ h1,
     color: $vu-oak-dark;
     text-decoration: underline;
   }
+}
+
+// Snakemake-only filter bar, rendered by gallery.html above the card grid
+// and wired by assets/js/masi-gallery-filter.js.
+.gallery-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.85rem;
+  color: $vu-text-muted;
+
+  label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    cursor: pointer;
+    font-weight: 500;
+    color: $vu-black;
+  }
+
+  input[type="checkbox"],
+  input[type="radio"] {
+    width: 15px;
+    height: 15px;
+    accent-color: #2e7d32;
+  }
+
+  input[value="adapted"] {
+    accent-color: #b7791f; // amber, matching the adapted snake mark
+  }
+
+  .gallery-filter-count {
+    margin-left: auto;
+    font-size: 0.78rem;
+  }
+}
+
+.gallery-card[hidden] {
+  display: none;
 }
