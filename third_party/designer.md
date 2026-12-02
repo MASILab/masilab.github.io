@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 7
 summary: "Diffusion preprocessing toolkit (DESIGNER-v2) used for standard-model microstructure fitting"
-zenodo: pending
 license: "NOASSERTION (see upstream repository terms)"
 repo: https://github.com/NYU-DiffusionMRI/DESIGNER-v2
 ---
@@ -58,5 +57,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.

@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 2
 summary: "Robust preprocessing pipeline for functional MRI (BIDS)"
-zenodo: pending
 license: "Apache-2.0"
 repo: https://github.com/nipreps/fmriprep
 ---
@@ -56,5 +55,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.

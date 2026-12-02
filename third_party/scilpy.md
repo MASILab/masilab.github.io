@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 5
 summary: "Diffusion post-processing toolbox: DTI/DKI metric fitting and tractometry utilities"
-zenodo: pending
 license: "MIT (scilpy), BSD-2 (DIPY), MPL-2.0 (MRtrix3)"
 repo: https://github.com/scilus/scilpy
 ---
@@ -49,5 +48,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.

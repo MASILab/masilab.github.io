@@ -14,10 +14,7 @@ common command-line convention (inputs at `/INPUTS`, outputs at `/OUTPUTS`,
 scratch at `/tmp`), determinism and exit-code validation, and workflow
 integration. Please cite the original work when you use these.
 
-Each page's container is pending a Zenodo DOI — links marked **(pending)** will
-point at the published record once uploads complete.
-
-{: .warning}
-**Draft.** Zenodo records for these images have not been created yet; usage
-paths below reference the lab's NFS copies. Some license terms (FreeSurfer)
-require you to bind your own license file.
+{: .note}
+These containers were built and adapted by the MASI Lab for our workflow.
+If a tool was built by your group, or you would like private access to a singularity
+image, contact the MASI Lab group.

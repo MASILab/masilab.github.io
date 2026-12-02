@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 1
 summary: "Cortical surface reconstruction (recon-all) and NextBrain histology-informed segmentation"
-zenodo: pending
 license: "FreeSurfer software license"
 repo: https://github.com/freesurfer/freesurfer
 ---
@@ -15,14 +14,6 @@ package: it turns raw T1-weighted MRI into white/gray matter surfaces and
 cortical parcellations with thickness, area, and volume measures. Two distinct
 builds are used in our workflow for two distinct jobs — they are not
 interchangeable, and only the 7.2.0 recon-all image needs a license bind.
-
-
-{: .warning}
-**FreeSurfer license.** FreeSurfer's terms require you to bind your own license
-file into the container. *Draft state: while these pages are being written, the
-MASI Lab license is bound by the workflow rules* — external runs must provide
-`freesurfer_license` in `config.yaml` and bind the file (see usage).
-
 
 
 ## Container images
@@ -85,5 +76,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.

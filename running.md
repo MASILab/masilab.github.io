@@ -70,8 +70,7 @@ made sense at the time:
 | [Vasculature Smoothing](/brain/vss/) | — | No container; runs from a conda environment |
 
 The [Third Party](/third_party/) tools run from images hosted on the lab's
-NFS share until their Zenodo records are published; each tool page lists the
-current path and will link the Zenodo DOI once uploaded.
+NFS share; each tool page lists the path its rules use.
 
 A Zenodo DOI pins one exact build of an image forever, which is what you want in a
 methods section. A Docker Hub tag can be rebuilt under the same name, so record

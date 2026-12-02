@@ -78,15 +78,6 @@ layout: default
       {% if page.license %}
         <p class="gallery-item-tag">{{ page.license }}</p>
       {% endif %}
-      {% if page.zenodo %}
-        <p class="gallery-item-zenodo">
-          {% if page.zenodo == "pending" %}
-            Image download: Zenodo record <em>pending</em>
-          {% else %}
-            Image download: <a href="{{ page.zenodo }}" target="_blank" rel="noopener">Zenodo record</a>
-          {% endif %}
-        </p>
-      {% endif %}
     </div>
   {% endif %}
 </div>

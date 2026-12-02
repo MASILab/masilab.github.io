@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 6
 summary: "Multi-step diffusion pipeline image (TractoFlow 2.2.1) and scilpy NODDI modelling"
-zenodo: pending
 license: "NOASSERTION (TractoFlow — check upstream terms); scilpy commands MIT"
 repo: https://github.com/scilus/tractoflow
 ---
@@ -58,5 +57,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.

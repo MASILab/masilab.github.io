@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 13
 summary: "CNN-based thalamic nuclei segmentation and thalamo-cortical connectivity"
-zenodo: pending
 license: "Proprietary — see original authors"
 ---
 
@@ -48,5 +47,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.

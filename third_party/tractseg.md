@@ -5,7 +5,6 @@ layout: gallery-item
 snake: adapted
 nav_order: 4
 summary: "Fast white matter tract segmentation and endpoint surfaces from diffusion MRI"
-zenodo: pending
 license: "MIT (TractSeg); model weights: see upstream license terms"
 repo: https://github.com/MIC-DKFZ/TractSeg
 ---
@@ -46,5 +45,5 @@ workflow](https://github.com/MASILab/masi_snakemake) by the MASI Lab,
 Vanderbilt University. The tool itself is third-party; please cite the
 original authors above.
 
-Container image: **Zenodo record pending** — the image currently lives at
-`/nfs2/harmonization/singularities/`.
+If a tool was built by your group, or you would like private access to the
+singularity image, contact the MASI Lab group.
