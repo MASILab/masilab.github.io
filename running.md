@@ -69,6 +69,9 @@ made sense at the time:
 | [Diffusion Smoothing](/brain/dss/) | `dss_fmri_atlas.sif` | [NITRC](https://dss_fmri_atlas.projects.nitrc.org/) |
 | [Vasculature Smoothing](/brain/vss/) | — | No container; runs from a conda environment |
 
+The [Third Party](/third_party/) tools run from images hosted on the lab's
+NFS share; each tool page lists the path its rules use.
+
 A Zenodo DOI pins one exact build of an image forever, which is what you want in a
 methods section. A Docker Hub tag can be rebuilt under the same name, so record
 the digest if you need to reproduce a run years later.

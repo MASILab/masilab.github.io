@@ -3,6 +3,7 @@ title: Superficial WM
 parent: Brain
 layout: gallery-item
 summary: Lobar short association fiber tractography and diffusion metric summaries from diffusion MRI
+snake: true
 image: /assets/images/brain/swm.jpg
 ---
 

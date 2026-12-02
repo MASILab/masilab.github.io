@@ -139,7 +139,13 @@ layout: default
   {% for item in gallery_items %}
   {% assign gallery_name = item.title %}
   {% assign gallery_desc = item.summary %}
-  <div class="gallery-card">
+  {% assign snake_mark = "no" %}
+  {% if item.snake == "adapted" %}
+    {% assign snake_mark = "adapted" %}
+  {% elsif item.snake %}
+    {% assign snake_mark = "yes" %}
+  {% endif %}
+  <div class="gallery-card" data-snake="{{ snake_mark }}">
     <a class="gallery-card-link" href="{{ item.url | relative_url }}">
       <div class="gallery-card-thumb">
         {% if item.image %}
@@ -160,8 +166,12 @@ layout: default
             {% endfor %}
           </ul>
         {% endif %} -->
-        {% if item.snake %}
-          <span class="gallery-card-snake" title="MASI Snakemake Compatible">{{ snake_svg }}</span>
+        {% if snake_mark != "no" %}
+          {% if snake_mark == "adapted" %}
+            <span class="gallery-card-snake gallery-card-snake-adapted" title="Third-party tool — Snakemake-compatible, adapted by MASI Lab">{{ snake_svg }}</span>
+          {% else %}
+            <span class="gallery-card-snake" title="MASI Snakemake Compatible">{{ snake_svg }}</span>
+          {% endif %}
         {% endif %}
       </div>
     </a>
